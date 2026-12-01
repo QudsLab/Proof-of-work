@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "repository": "https://github.com/QudsLab/Proof-of-work",
-  "generated": "2026-11-29T05:34:14.982795Z",
+  "generated": "2026-12-01T05:13:20.779828Z",
   "note": "Development libraries for rare cases where static linking is needed",
   "platforms": {
     "android": {},
@@ -15,8 +15,8 @@
             "size": 2902,
             "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/win/32/client/c_lib/client.lib",
             "hashes": {
-              "md5": "b2249e8e11cbc939a685abda2d8d442b",
-              "sha256": "33c18b37da65a95c6f43480111cd9231b8f34251b659b8366855e91c95954865"
+              "md5": "e6840bfaf9a2d5988da8408c9113ea94",
+              "sha256": "aab66d852ee0a3dbf8beb93480154eb555976ed620cd7c6200334d2edfc2a9ca"
             }
           }
         ],
@@ -25,8 +25,8 @@
             "size": 2878,
             "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/win/32/server/c_lib/server.lib",
             "hashes": {
-              "md5": "526938e447c6a3d1b85de836b055d629",
-              "sha256": "f5b728fde9ae3bd241d99d4955fa14f814105f1379829779e098fc7f2121bdba"
+              "md5": "040d52ee078cdbb4a7f1e1a75e02423f",
+              "sha256": "abc4706b1c58b2bbad904c72bfe8ae49f75b9978eaba5eeca10e3d3c9d18e4e2"
             }
           }
         ]
@@ -37,8 +37,8 @@
             "size": 2902,
             "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/win/64/client/c_lib/client.lib",
             "hashes": {
-              "md5": "b2249e8e11cbc939a685abda2d8d442b",
-              "sha256": "33c18b37da65a95c6f43480111cd9231b8f34251b659b8366855e91c95954865"
+              "md5": "fbd091bfcc25a2f0be904894eee0314b",
+              "sha256": "c897cbc9255e36a36e480bee3ef64ce98f4bce8816f8a635e1d9f98a22e3d676"
             }
           }
         ],
@@ -47,8 +47,8 @@
             "size": 2878,
             "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/win/64/server/c_lib/server.lib",
             "hashes": {
-              "md5": "64f591df02b1111bfac5a3012d880764",
-              "sha256": "933219f42291b068251695325b018d7bc470d66f4fbc8ec32bb15c3d4149a132"
+              "md5": "02ee22c6c0f6150b0774739b0071eb4e",
+              "sha256": "ef028e2a85f4e8be7d8d04868c7e0821c69778e807ad9d1f1aefc7f4635cc99f"
             }
           }
         ]
