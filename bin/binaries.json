@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "repository": "https://github.com/QudsLab/Proof-of-work",
-  "generated": "2026-12-03T19:14:47.295378Z",
+  "generated": "2026-12-04T22:53:53.308005Z",
   "platforms": {
     "android": {
       "arm64": {
@@ -139,6 +139,30 @@
         ]
       }
     },
+    "macos": {
+      "arm64": {
+        "client": [
+          {
+            "size": 239984,
+            "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/macos/arm64/client/libclient.dylib",
+            "hashes": {
+              "md5": "3b5dd71e1b5f3a9138b1272a4ebc5e19",
+              "sha256": "fb16dbba8e4e4ece9ce34db9f7bfed68d22a8652a710a2deea2e11d7a3dfe347"
+            }
+          }
+        ],
+        "server": [
+          {
+            "size": 239984,
+            "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/macos/arm64/server/libserver.dylib",
+            "hashes": {
+              "md5": "1e69baa69bfc96bd3ddda906514a2534",
+              "sha256": "2c86b4135bd03261c03f57b816153b6991a46fa08e858f4962ab0c4539ed9397"
+            }
+          }
+        ]
+      }
+    },
     "wasm": {
       "wasm": {
         "client": [
@@ -154,8 +178,8 @@
             "size": 99897,
             "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/wasm/client/client.wasm",
             "hashes": {
-              "md5": "19ab03502d4884e243984a4f394b047b",
-              "sha256": "313b67ed56b1158eca81583e38054970fbf210f9af1f7056453ba75cbf80a92b"
+              "md5": "83d5c4f216db1840b36363c54a081928",
+              "sha256": "25e5bcd4bac52d87353cba683446a7a3a7bbc79fbbeccb21109bca7e995213d6"
             }
           }
         ],
@@ -164,8 +188,8 @@
             "size": 99152,
             "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/wasm/server/server.wasm",
             "hashes": {
-              "md5": "6bb398b89791d45a1f0235fb02673302",
-              "sha256": "7c6ba48284ab85572b83158e5e989fa92ebde817dff64b56d80b7327d264acd7"
+              "md5": "bcd5f7b1551021f77467a4112acdaf70",
+              "sha256": "38406f7c14dab6d79765ce416dee4aca552292ce0cf3191f23e0a0be741ec801"
             }
           },
           {
@@ -186,8 +210,8 @@
             "size": 187958,
             "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/win/32/client/client.dll",
             "hashes": {
-              "md5": "3d68fef52ad9bda5c029485cd2475b52",
-              "sha256": "f1ecbde41737e7dab5d75145135a71129f6e555ee6f9f097909e8e7d20238017"
+              "md5": "4fa209135bed1b0d2bdf27c3399f67cd",
+              "sha256": "4eb13d65abdbfc717bc0ad6f40a9eb9430386ed2c6c8dce323f014c0854b90b0"
             }
           }
         ],
@@ -196,8 +220,8 @@
             "size": 187442,
             "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/win/32/server/server.dll",
             "hashes": {
-              "md5": "c7221ac02755951540e58bce6615938f",
-              "sha256": "a92430b8a2eb48e656b8ae7816d29ee2688fbe6fbb5be4a8efb0f5ace203fbe6"
+              "md5": "b145fd9146e977c91848b0824d046a94",
+              "sha256": "8a12e11d8b5bb979d2f096c17715abf718a7786875fd8a472b81f49264eb985c"
             }
           }
         ]
@@ -208,8 +232,8 @@
             "size": 187958,
             "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/win/64/client/client.dll",
             "hashes": {
-              "md5": "2787e64e3b83163f771eec427eaea84d",
-              "sha256": "5009b79f6dbccedd702084198327223d4801ddc336c199c6b1038a4adf1a6fdc"
+              "md5": "494bc10e0f066cdff49addd628617969",
+              "sha256": "eea34e83291f9db79cd39af3cb920ae982566b7a3a10eb24bbabcd3b437f44c7"
             }
           }
         ],
@@ -218,8 +242,8 @@
             "size": 187442,
             "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/win/64/server/server.dll",
             "hashes": {
-              "md5": "fd7a0fb69eb733034a0f739a5ae7e147",
-              "sha256": "eef7cc7af35ffab4a1467b181ff915e16f9ec582c0753fd5d5d9f2298abe09e0"
+              "md5": "b377e1de9dac086973d99ba95b650e6b",
+              "sha256": "341dbb4b2dac9419131e85e08a5b8f327ca3c24297fd863992dadae2644d86e8"
             }
           }
         ]
