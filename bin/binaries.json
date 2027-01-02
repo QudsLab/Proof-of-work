@@ -1,27 +1,27 @@
 {
   "version": "1.0.0",
   "repository": "https://github.com/QudsLab/Proof-of-work",
-  "generated": "2027-01-01T04:23:53.409739Z",
+  "generated": "2027-01-02T04:41:18.205070Z",
   "platforms": {
     "android": {
       "arm64": {
         "client": [
           {
-            "size": 216288,
+            "size": 216304,
             "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/android/arm64/client/libclient.so",
             "hashes": {
-              "md5": "08b773593f80fb81bdd117a33fa86c82",
-              "sha256": "4f8ad6e9550bca4a050a1d3eba59e67462ec3dc5d22b33c9f41ba021075f20a1"
+              "md5": "40e30341587bc659673c88753fc6bbd0",
+              "sha256": "c11fc17f22ed4a3388355468f597bc41a065baba4c48cd9b7594d3e9766369f6"
             }
           }
         ],
         "server": [
           {
-            "size": 215792,
+            "size": 215808,
             "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/android/arm64/server/libserver.so",
             "hashes": {
-              "md5": "01f6ced26b61947d0e695fd9f2b653ba",
-              "sha256": "fa3e675391ae583ce2976eeecc4d61fb57df4c4c9da5f2a2421dd0d22f27052f"
+              "md5": "ac26369d799ebf49f7f2818d7f295c7f",
+              "sha256": "cf41c326fb3ffe6d8a46b4ca4b4e05330ce3eebbeba8b069fcf2c4b85a82c03b"
             }
           }
         ]
@@ -29,21 +29,21 @@
       "armv7": {
         "client": [
           {
-            "size": 228812,
+            "size": 228764,
             "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/android/armv7/client/libclient.so",
             "hashes": {
-              "md5": "94242dd367af4180a2b17cec3abcd366",
-              "sha256": "d1f5e616ed7ee996df0aef77bd00688e9f66bc2e7ddbd521113229c3f139c827"
+              "md5": "ffc7bbfa5588c4f4126f1808a3192743",
+              "sha256": "a2ee5c45b851aac1df0df6cbed6f2e9dd94b28694de6e8fe08931f04118c991f"
             }
           }
         ],
         "server": [
           {
-            "size": 228360,
+            "size": 228312,
             "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/android/armv7/server/libserver.so",
             "hashes": {
-              "md5": "e9b5cb07655bd86ff3e650b8385fef4f",
-              "sha256": "d4f59c5c9d5ed56a3d813c372da0446efbd69b95d44d136cf822a2c6ea84277e"
+              "md5": "9a7da645fe1f39270dc3560e342a3b50",
+              "sha256": "35f257b54e832f1f172872b5f4bc13832bbd746261755fc37537d06c774f4856"
             }
           }
         ]
@@ -51,21 +51,21 @@
       "x86": {
         "client": [
           {
-            "size": 198732,
+            "size": 198700,
             "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/android/x86/client/libclient.so",
             "hashes": {
-              "md5": "6194221cc4fe96aea3b06bebf9f8689c",
-              "sha256": "ca188b63a884ff3f0b3575ea5ed2086d1d3803472fee6e6c4c8753574546abfd"
+              "md5": "25fec376305f12691934e96ef2834cf9",
+              "sha256": "49233f232c14432b4b14e1bb247b4bb794a1e7b4b717ab70c695c5245fb6ff9c"
             }
           }
         ],
         "server": [
           {
-            "size": 198216,
+            "size": 198184,
             "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/android/x86/server/libserver.so",
             "hashes": {
-              "md5": "624ad9f0cd438007d10ea2ef725e8350",
-              "sha256": "434b267e9bd79405da735811e438ed18e6e7709c453656560dcfb70145bc2321"
+              "md5": "0521fb6b816baf6fbe7cf4535d6bb5b0",
+              "sha256": "814bf2b2911b05a1edfd975cfe55e76b99558794fc1d5cadfdb2c8facce7e016"
             }
           }
         ]
@@ -76,8 +76,8 @@
             "size": 185848,
             "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/android/x86_64/client/libclient.so",
             "hashes": {
-              "md5": "ef9a9fb10ba11760098b50b42d32b442",
-              "sha256": "e0ace1c9a3e0a037ef4cf4f6adf9a0bd1b58b6f68454a747470f7b766f5f6cb2"
+              "md5": "834a113418802a1ffdb2ac7b53d5bba0",
+              "sha256": "67411bd5d9ababb76dd9305a8110b195a807c5a6719e179ecf96fc09a339beff"
             }
           }
         ],
@@ -86,8 +86,8 @@
             "size": 185216,
             "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/android/x86_64/server/libserver.so",
             "hashes": {
-              "md5": "ca95cddf8abdb0d47f6e4cca1eaef5b0",
-              "sha256": "173fa00fc1f0f90d97354dd5fce183d4aa3a62f91e5d2b87646e60d47e856af6"
+              "md5": "fbeee131b9e34d8e22e12fd4ce3394eb",
+              "sha256": "91523b76e12ac9bca040712cf3fc70294b62c4ea3ea7fd79dac44ffe704b9434"
             }
           }
         ]
@@ -100,8 +100,8 @@
             "size": 175800,
             "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/linux/64/client/libclient.so",
             "hashes": {
-              "md5": "079889fb684b1badf42f1e342495f1d3",
-              "sha256": "9a5af4fa05b1b891e9673752b782eb94fd8e2ca267c9228989f71d93aaf5c5b1"
+              "md5": "952c41d25c150fd1474c965288ab138f",
+              "sha256": "d37d46efbfcc70ecbab2a66483711ace1c623f085764326ad1f4c004ffc9a1a1"
             }
           }
         ],
@@ -110,8 +110,54 @@
             "size": 175808,
             "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/linux/64/server/libserver.so",
             "hashes": {
-              "md5": "e20b02171e53ae0c481a4bf69d65e2cc",
-              "sha256": "4cb53f9687982a1c7cf137645ef65be8e23eb824f62c1950918fa2362422f93b"
+              "md5": "2ec7e525942b60a232924501bb5a3648",
+              "sha256": "dd34d993923dd70acac31290747d8a09771b3a5bcd684af85bb07f69ceacc228"
+            }
+          }
+        ]
+      },
+      "arm64": {
+        "client": [
+          {
+            "size": 175800,
+            "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/linux/arm64/client/libclient.so",
+            "hashes": {
+              "md5": "952c41d25c150fd1474c965288ab138f",
+              "sha256": "d37d46efbfcc70ecbab2a66483711ace1c623f085764326ad1f4c004ffc9a1a1"
+            }
+          }
+        ],
+        "server": [
+          {
+            "size": 175808,
+            "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/linux/arm64/server/libserver.so",
+            "hashes": {
+              "md5": "2ec7e525942b60a232924501bb5a3648",
+              "sha256": "dd34d993923dd70acac31290747d8a09771b3a5bcd684af85bb07f69ceacc228"
+            }
+          }
+        ]
+      }
+    },
+    "macos": {
+      "arm64": {
+        "client": [
+          {
+            "size": 239984,
+            "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/macos/arm64/client/libclient.dylib",
+            "hashes": {
+              "md5": "3b5dd71e1b5f3a9138b1272a4ebc5e19",
+              "sha256": "fb16dbba8e4e4ece9ce34db9f7bfed68d22a8652a710a2deea2e11d7a3dfe347"
+            }
+          }
+        ],
+        "server": [
+          {
+            "size": 239984,
+            "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/macos/arm64/server/libserver.dylib",
+            "hashes": {
+              "md5": "1e69baa69bfc96bd3ddda906514a2534",
+              "sha256": "2c86b4135bd03261c03f57b816153b6991a46fa08e858f4962ab0c4539ed9397"
             }
           }
         ]
@@ -121,37 +167,37 @@
       "wasm": {
         "client": [
           {
+            "size": 99897,
+            "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/wasm/client/client.wasm",
+            "hashes": {
+              "md5": "84106e738c29a79b1e48f800f3c19413",
+              "sha256": "c28f23aeeb2ef04b9d69d1bd01f44a62651ed750f9792ecb0344717859d32101"
+            }
+          },
+          {
             "size": 14205,
             "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/wasm/client/client.js",
             "hashes": {
               "md5": "7c7a9cf2cb65acd9d9edc9c436c04412",
               "sha256": "c051a24398bccd7d84b3b6498f0a5bc595207616f6d92a6afcdb8b7a95da7951"
             }
-          },
-          {
-            "size": 99897,
-            "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/wasm/client/client.wasm",
-            "hashes": {
-              "md5": "4bdf176185d4bf8b754fb9c6f4f15b58",
-              "sha256": "c1491e02fa86b156009995e4dc32dc1d20f1c5f75b091ae1d8dfc9b723f112a9"
-            }
           }
         ],
         "server": [
-          {
-            "size": 99152,
-            "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/wasm/server/server.wasm",
-            "hashes": {
-              "md5": "aad0a239efe12ec02144c88affae527d",
-              "sha256": "39beaebd2963486b2759e77fcd3ef4d2ebf133d927b9a4061bfc3972c4f462bc"
-            }
-          },
           {
             "size": 14165,
             "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/wasm/server/server.js",
             "hashes": {
               "md5": "f40906446927476108e09cfef54384a5",
               "sha256": "7c2c4c698e510d6044669618b2c35a2f9950e395c3b0f177c061ea08b759f021"
+            }
+          },
+          {
+            "size": 99152,
+            "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/wasm/server/server.wasm",
+            "hashes": {
+              "md5": "6ed7fe695b268faa8e4c59fd77402638",
+              "sha256": "e15c639d8c19b583e319e2673f36c00e8435c5ddfe5f4171ac4f25f94e4788c6"
             }
           }
         ]
@@ -164,8 +210,8 @@
             "size": 187958,
             "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/win/32/client/client.dll",
             "hashes": {
-              "md5": "5e9cd97588d7a53c91d1b7ff2fac0174",
-              "sha256": "faab48f849f37fa0bff202b915564d884e1bce81f08c6366f11e1856d6c1f9fa"
+              "md5": "0bddeb50b76eab2ad19dab40107dc3a2",
+              "sha256": "9eadb431a4b4049a69f51afee72f6c641799254456ceeb60605bf1f1ecf2f3a7"
             }
           }
         ],
@@ -174,8 +220,8 @@
             "size": 187442,
             "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/win/32/server/server.dll",
             "hashes": {
-              "md5": "55fba6e27bd394ab353a95a7f5921567",
-              "sha256": "4be3198e83584f7ee7e4ce1b19c9048e15bd9e2a654d119cbb4a45b524acbd9b"
+              "md5": "c1b2b73a8a6acdc42e15a1753c422602",
+              "sha256": "2ce1bedd3795add6a1434ae048680d4550b780a62ca28210e922903c89e5b53d"
             }
           }
         ]
@@ -186,8 +232,8 @@
             "size": 187958,
             "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/win/64/client/client.dll",
             "hashes": {
-              "md5": "b5c1573facb5e7439b45e33d24919bb2",
-              "sha256": "20c92099bf2a2bfdb31303c1aa2687761c9a0cafd1ee65bd62f8a53d949239db"
+              "md5": "487ae2f35320c791993c4b26daae9b8b",
+              "sha256": "c267b769183674be515675a550cee5988446b6737599cd92100600ea553ce3d3"
             }
           }
         ],
@@ -196,8 +242,8 @@
             "size": 187442,
             "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/win/64/server/server.dll",
             "hashes": {
-              "md5": "bdd063a9ae3274d8113f03b1d08abc5e",
-              "sha256": "1198581a057c8977c0d0b38057dce8749d1f9efb5084c6622cd4223d629b65d9"
+              "md5": "8de2c50c14be7a164c636b0ff9118d45",
+              "sha256": "3bd1371dd357470ccd1a653c69870c5185493c241a81d826f6bbdbcf8da72d72"
             }
           }
         ]

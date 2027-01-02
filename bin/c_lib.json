@@ -1,11 +1,12 @@
 {
   "version": "1.0.0",
   "repository": "https://github.com/QudsLab/Proof-of-work",
-  "generated": "2027-01-01T04:23:53.410200Z",
+  "generated": "2027-01-02T04:41:18.205358Z",
   "note": "Development libraries for rare cases where static linking is needed",
   "platforms": {
     "android": {},
     "linux": {},
+    "macos": {},
     "wasm": {},
     "windows": {
       "32": {
@@ -14,8 +15,8 @@
             "size": 2902,
             "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/win/32/client/c_lib/client.lib",
             "hashes": {
-              "md5": "f51eb6d84619000b2c10203eebbb71a8",
-              "sha256": "0b7bb8e6079a6a342552c81963992d48a9036ab968244e320e8209dde8d35ecb"
+              "md5": "ae32c357bda75735691b121f97edbdf4",
+              "sha256": "4b5ae8a7f3f756bc3608459b92dba9ff5bbb2297d40ab34ecb9e95aa739bfe0d"
             }
           }
         ],
@@ -24,8 +25,8 @@
             "size": 2878,
             "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/win/32/server/c_lib/server.lib",
             "hashes": {
-              "md5": "ce7ef5dc754b479786d1667b36efe736",
-              "sha256": "d11b538fd3d38f38446643fc2c43671fe780684fdd599b7a13dedec82fdb6e9b"
+              "md5": "77e49850630efc52c91235829aaaca0f",
+              "sha256": "0d4ba3eb16e74d63e62544c0615b2862a1232a0eb08552c7bcdbeb3fa8303f87"
             }
           }
         ]
@@ -36,8 +37,8 @@
             "size": 2902,
             "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/win/64/client/c_lib/client.lib",
             "hashes": {
-              "md5": "314fd3cb1bba37458bc26f9507f8b0e7",
-              "sha256": "38d0cdcee420134f7fbd212369fe7959f5950790cd47fb5f32ca538f924dbd66"
+              "md5": "a3fee0ebada341e1356afcb2913d6472",
+              "sha256": "c458494bfced0d8ece666d46b2cecbfb95b89558b20bb4c73fd5b8f805888948"
             }
           }
         ],
@@ -46,8 +47,8 @@
             "size": 2878,
             "url": "https://raw.githubusercontent.com/QudsLab/Proof-of-work/main/bin/win/64/server/c_lib/server.lib",
             "hashes": {
-              "md5": "31816d80c4b43d733b633a617ff66641",
-              "sha256": "e0215a4dba7b9f15cb165271d0278b90562666ea8c0d82c21c19459b444a0b97"
+              "md5": "54aab4eb10212576b696c20dd966d5af",
+              "sha256": "7e0bbf53218a02e9d28308352f2334ab830e2635a21c1c956780fa583429dd86"
             }
           }
         ]
